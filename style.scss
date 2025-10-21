@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+@mixin flexCenter(){
+    background-size: cover;
+    background-position: center;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    background-color: black;
+    gap: 10px;
+
+
+    section{
+        height: 100%;
+        border: 2px solid black;
+        flex-grow: 1;
+        transition: all 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+        cursor: pointer;
+    }
+    section:hover{
+        flex-grow: 2;
+        
+    }
+
+    section:nth-child(1){
+        background-image: url(https://i.pinimg.com/736x/7f/3a/17/7f3a17ca22a4bfe42b8738fb7d11cc08.jpg);
+        @include flexCenter()
+    }
+    section:nth-child(2){
+        background-image: url(https://i.pinimg.com/1200x/c2/11/55/c211551df675567fe4a32a7a751b55f7.jpg);
+        @include flexCenter()
+    }
+    section:nth-child(3){
+        background-image: url(https://i.pinimg.com/736x/9e/7a/48/9e7a4888c398045427226d0b8d86606e.jpg);
+        @include flexCenter()
+    }
+    section:nth-child(4){
+        background-image: url(https://i.pinimg.com/736x/f3/c7/35/f3c735a0beb504884a1cad820d6058e8.jpg);
+        @include flexCenter()
+    }
+    section:nth-child(5){
+        background-image: url(https://i.pinimg.com/736x/d2/4b/01/d24b0157561f664b3002626cc340a8e5.jpg);
+        @include flexCenter()
+    }
+}
